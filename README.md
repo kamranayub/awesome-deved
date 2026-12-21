@@ -91,6 +91,7 @@ Part of "Higher DevEd," these are platforms that train and upskill developers (m
 - [Educative](https://educative.com) - Self-paced developer education platform
 - [FreeCodeCamp](https://freecodecamp.org) - Non-profit site where anyone can contribute educational content, get certifications, and find jobs.
 - [Pluralsight](https://pluralsight.com) - The professional tech upskilling platform
+- [Git Rescue Lab](https://deepakdevlabs18.github.io/git-rescue-lab/) - Practice recovering from Git mistakes by comparing changes to commits, staged files and the stash. ([source](https://github.com/DeepakDevLabs18/git-rescue-lab))
 - [Wilco](https://trywilco.com) - Gamified hands-on simulator for teaching developers how to use dev tools and products in a real-world-like environment using Quests
 
 ## Course Creation
